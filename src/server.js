@@ -1,6 +1,5 @@
-const app = require('/app');
+const app = require('./app');
 const sequelize = require('./config/database');
-const { Sequelize } = require('sequelize');
 
 const PORT = process.env.PORT || 3000;
 
@@ -11,4 +10,4 @@ sequelize.sync()
                 console.log(`Servidor corriendo en http://localhost:${PORT}`)
         );
     })
-    .catch(err => console.error(`Error DB: `, err))
+    .catch(err => console.error('Error DB: ', err))
